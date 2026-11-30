@@ -1,4 +1,6 @@
-select
+{{ config(materialized = 'view') }}
+
+SELECT
 	job_id,
 	job_title,
 	company_name,
