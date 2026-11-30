@@ -11,6 +11,10 @@ wheels/
 
 .vscode
 
+# Data Files
 data/
 *.duckdb
 logs/
+
+# dbt generated files
+.user.yml
